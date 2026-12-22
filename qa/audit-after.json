@@ -1,0 +1,171 @@
+[
+  {
+    "w": 1440,
+    "h": 900,
+    "overflow": {
+      "outer": 1440,
+      "viewport": 1440,
+      "hero": 900,
+      "heroParent": 900,
+      "header": 86,
+      "text": []
+    }
+  },
+  {
+    "w": 1440,
+    "id": "#start",
+    "violations": []
+  },
+  {
+    "w": 1440,
+    "id": "#journey",
+    "violations": []
+  },
+  {
+    "w": 1440,
+    "id": "#locations",
+    "violations": []
+  },
+  {
+    "w": 1440,
+    "id": "#route",
+    "violations": []
+  },
+  {
+    "w": 1440,
+    "id": "#gallery",
+    "violations": []
+  },
+  {
+    "w": 1440,
+    "id": "#night",
+    "violations": []
+  },
+  {
+    "w": 1440,
+    "id": "#about",
+    "violations": []
+  },
+  {
+    "w": 1440,
+    "state": "modal",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "overflow": {
+      "outer": 390,
+      "viewport": 390,
+      "hero": 844,
+      "heroParent": 844,
+      "header": 66,
+      "text": []
+    }
+  },
+  {
+    "w": 390,
+    "id": "#start",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "id": "#journey",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "id": "#locations",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "id": "#route",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "id": "#gallery",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "id": "#night",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "id": "#about",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "state": "menu",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "state": "modal",
+    "violations": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "overflow": {
+      "outer": 844,
+      "viewport": 844,
+      "hero": 540,
+      "heroParent": 540,
+      "header": 74,
+      "text": []
+    }
+  },
+  {
+    "w": 821,
+    "h": 660,
+    "overflow": {
+      "outer": 821,
+      "viewport": 821,
+      "hero": 660,
+      "heroParent": 660,
+      "header": 74,
+      "text": []
+    }
+  },
+  {
+    "w": 601,
+    "h": 640,
+    "overflow": {
+      "outer": 601,
+      "viewport": 601,
+      "hero": 640,
+      "heroParent": 640,
+      "header": 74,
+      "text": []
+    }
+  },
+  {
+    "w": 320,
+    "h": 640,
+    "overflow": {
+      "outer": 320,
+      "viewport": 320,
+      "hero": 640,
+      "heroParent": 640,
+      "header": 66,
+      "text": []
+    }
+  },
+  {
+    "w": 2560,
+    "h": 1440,
+    "overflow": {
+      "outer": 2560,
+      "viewport": 2560,
+      "hero": 1440,
+      "heroParent": 1440,
+      "header": 86,
+      "text": []
+    }
+  }
+]

@@ -1,0 +1,1232 @@
+[
+  {
+    "w": 1440,
+    "h": 900,
+    "overflow": {
+      "outer": 1440,
+      "viewport": 1440,
+      "hero": 900,
+      "heroParent": 900,
+      "header": 86,
+      "text": []
+    }
+  },
+  {
+    "w": 1440,
+    "id": "#start",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "#journey",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "#locations",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "#route",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "#gallery",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "#night",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "id": "#about",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 1440,
+    "state": "modal",
+    "violations": []
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "overflow": {
+      "outer": 390,
+      "viewport": 390,
+      "hero": 844,
+      "heroParent": 844,
+      "header": 66,
+      "text": []
+    }
+  },
+  {
+    "w": 390,
+    "id": "#start",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "#journey",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "#locations",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "#route",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "#gallery",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "#night",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "id": "#about",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "button[data-location=\"1\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"2\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[data-location=\"3\"] > span"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.45 (foreground color: #718071, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(1) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(3) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(4) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(5) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(6) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(7) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".gallery-card:nth-child(8) > .gallery-label > small"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.08 (foreground color: #697366, background color: #eaeae1, font size: 7.5pt (10px), font weight: bold). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "state": "menu",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          [
+            "button[data-location=\"1\"] > span"
+          ],
+          [
+            "button[data-location=\"2\"] > span"
+          ],
+          [
+            "button[data-location=\"3\"] > span"
+          ],
+          [
+            ".gallery-card:nth-child(1) > .gallery-label > small"
+          ],
+          [
+            "button[aria-label=\"Открыть фото: Ущелье Ала-Арча\"] > .gallery-label > small"
+          ],
+          [
+            ".gallery-card:nth-child(3) > .gallery-label > small"
+          ],
+          [
+            ".gallery-card:nth-child(4) > .gallery-label > small"
+          ],
+          [
+            ".gallery-card:nth-child(5) > .gallery-label > small"
+          ],
+          [
+            ".gallery-card:nth-child(6) > .gallery-label > small"
+          ],
+          [
+            ".gallery-card:nth-child(7) > .gallery-label > small"
+          ],
+          [
+            ".gallery-card:nth-child(8) > .gallery-label > small"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "state": "modal",
+    "violations": []
+  },
+  {
+    "w": 844,
+    "h": 390,
+    "overflow": {
+      "outer": 844,
+      "viewport": 844,
+      "hero": 540,
+      "heroParent": 540,
+      "header": 74,
+      "text": []
+    }
+  },
+  {
+    "w": 821,
+    "h": 660,
+    "overflow": {
+      "outer": 821,
+      "viewport": 821,
+      "hero": 660,
+      "heroParent": 660,
+      "header": 74,
+      "text": []
+    }
+  },
+  {
+    "w": 601,
+    "h": 640,
+    "overflow": {
+      "outer": 601,
+      "viewport": 601,
+      "hero": 640,
+      "heroParent": 640,
+      "header": 74,
+      "text": []
+    }
+  },
+  {
+    "w": 320,
+    "h": 640,
+    "overflow": {
+      "outer": 320,
+      "viewport": 320,
+      "hero": 640,
+      "heroParent": 640,
+      "header": 66,
+      "text": []
+    }
+  },
+  {
+    "w": 2560,
+    "h": 1440,
+    "overflow": {
+      "outer": 2560,
+      "viewport": 2560,
+      "hero": 1440,
+      "heroParent": 1440,
+      "header": 86,
+      "text": []
+    }
+  }
+]

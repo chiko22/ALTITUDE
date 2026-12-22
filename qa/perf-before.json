@@ -1,0 +1,294 @@
+{
+  "desktop": {
+    "profile": {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "latency": 40,
+      "kbps": 10000,
+      "cpu": 1
+    },
+    "runs": [
+      {
+        "lcp": 1108,
+        "cls": 0.0044,
+        "transfer": 2230911,
+        "resources": [
+          {
+            "file": "styles.css",
+            "bytes": 13113
+          },
+          {
+            "file": "journey.css",
+            "bytes": 16227
+          },
+          {
+            "file": "motion.js",
+            "bytes": 4200
+          },
+          {
+            "file": "credits-data.js",
+            "bytes": 4076
+          },
+          {
+            "file": "journey.js",
+            "bytes": 8158
+          },
+          {
+            "file": "morning.webp",
+            "bytes": 421658
+          },
+          {
+            "file": "Manrope.ttf",
+            "bytes": 165000
+          },
+          {
+            "file": "gorge.webp",
+            "bytes": 1582408
+          },
+          {
+            "file": "mark.svg",
+            "bytes": 545
+          }
+        ]
+      },
+      {
+        "lcp": 652,
+        "cls": 0.0122,
+        "transfer": 2230911,
+        "resources": [
+          {
+            "file": "styles.css",
+            "bytes": 13113
+          },
+          {
+            "file": "journey.css",
+            "bytes": 16227
+          },
+          {
+            "file": "credits-data.js",
+            "bytes": 4076
+          },
+          {
+            "file": "motion.js",
+            "bytes": 4200
+          },
+          {
+            "file": "journey.js",
+            "bytes": 8158
+          },
+          {
+            "file": "morning.webp",
+            "bytes": 421658
+          },
+          {
+            "file": "Manrope.ttf",
+            "bytes": 165000
+          },
+          {
+            "file": "gorge.webp",
+            "bytes": 1582408
+          },
+          {
+            "file": "mark.svg",
+            "bytes": 545
+          }
+        ]
+      },
+      {
+        "lcp": 652,
+        "cls": 0.0125,
+        "transfer": 2230911,
+        "resources": [
+          {
+            "file": "styles.css",
+            "bytes": 13113
+          },
+          {
+            "file": "journey.css",
+            "bytes": 16227
+          },
+          {
+            "file": "motion.js",
+            "bytes": 4200
+          },
+          {
+            "file": "credits-data.js",
+            "bytes": 4076
+          },
+          {
+            "file": "journey.js",
+            "bytes": 8158
+          },
+          {
+            "file": "morning.webp",
+            "bytes": 421658
+          },
+          {
+            "file": "Manrope.ttf",
+            "bytes": 165000
+          },
+          {
+            "file": "gorge.webp",
+            "bytes": 1582408
+          },
+          {
+            "file": "mark.svg",
+            "bytes": 545
+          }
+        ]
+      }
+    ],
+    "median": {
+      "lcp": 652,
+      "cls": 0.0122,
+      "transfer": 2230911
+    }
+  },
+  "mobile": {
+    "profile": {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "latency": 100,
+      "kbps": 2000,
+      "cpu": 4
+    },
+    "runs": [
+      {
+        "lcp": 2376,
+        "cls": 0.002,
+        "transfer": 771193,
+        "resources": [
+          {
+            "file": "styles.css",
+            "bytes": 13113
+          },
+          {
+            "file": "journey.css",
+            "bytes": 16227
+          },
+          {
+            "file": "motion.js",
+            "bytes": 4200
+          },
+          {
+            "file": "credits-data.js",
+            "bytes": 4076
+          },
+          {
+            "file": "journey.js",
+            "bytes": 8158
+          },
+          {
+            "file": "morning-mobile.webp",
+            "bytes": 138028
+          },
+          {
+            "file": "Manrope.ttf",
+            "bytes": 165000
+          },
+          {
+            "file": "gorge-mobile.webp",
+            "bytes": 406320
+          },
+          {
+            "file": "mark.svg",
+            "bytes": 545
+          }
+        ]
+      },
+      {
+        "lcp": 2440,
+        "cls": 0.002,
+        "transfer": 771193,
+        "resources": [
+          {
+            "file": "styles.css",
+            "bytes": 13113
+          },
+          {
+            "file": "journey.css",
+            "bytes": 16227
+          },
+          {
+            "file": "motion.js",
+            "bytes": 4200
+          },
+          {
+            "file": "credits-data.js",
+            "bytes": 4076
+          },
+          {
+            "file": "journey.js",
+            "bytes": 8158
+          },
+          {
+            "file": "morning-mobile.webp",
+            "bytes": 138028
+          },
+          {
+            "file": "Manrope.ttf",
+            "bytes": 165000
+          },
+          {
+            "file": "gorge-mobile.webp",
+            "bytes": 406320
+          },
+          {
+            "file": "mark.svg",
+            "bytes": 545
+          }
+        ]
+      },
+      {
+        "lcp": 2388,
+        "cls": 0.002,
+        "transfer": 771193,
+        "resources": [
+          {
+            "file": "styles.css",
+            "bytes": 13113
+          },
+          {
+            "file": "journey.css",
+            "bytes": 16227
+          },
+          {
+            "file": "motion.js",
+            "bytes": 4200
+          },
+          {
+            "file": "credits-data.js",
+            "bytes": 4076
+          },
+          {
+            "file": "journey.js",
+            "bytes": 8158
+          },
+          {
+            "file": "morning-mobile.webp",
+            "bytes": 138028
+          },
+          {
+            "file": "Manrope.ttf",
+            "bytes": 165000
+          },
+          {
+            "file": "gorge-mobile.webp",
+            "bytes": 406320
+          },
+          {
+            "file": "mark.svg",
+            "bytes": 545
+          }
+        ]
+      }
+    ],
+    "median": {
+      "lcp": 2388,
+      "cls": 0.002,
+      "transfer": 771193
+    }
+  }
+}

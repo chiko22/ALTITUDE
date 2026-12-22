@@ -1,0 +1,13 @@
+{
+  "name": "altitude",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node qa/stage1.cjs && node qa/stage2.cjs && node qa/night-mobile.cjs && node qa/accessibility.cjs audit-after.json --strict && node qa/release.cjs",
+    "qa:perf": "node qa/performance.cjs perf-result.json"
+  },
+  "devDependencies": {
+    "axe-core": "4.11.1",
+    "playwright": "1.62.1"
+  }
+}
